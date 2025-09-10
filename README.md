@@ -91,6 +91,28 @@ src/
 - **Slow**: 300ms for modal animations
 - **Easing**: Custom cubic-bezier curves for natural motion
 
+## Screenshots
+
+### Search Modal in Action
+The search interface features a clean, modern design with real-time filtering and comprehensive results.
+
+![Search UI Demo](https://via.placeholder.com/800x600/f8f9fa/6b7280?text=Search+UI+Demo)
+
+*Screenshot showing the search modal with filter tabs, dropdown, and highlighted search results*
+
+### Key Features Demonstrated
+- **Real-time Search**: Type to instantly filter results with query highlighting
+- **Category Tabs**: Switch between All (30), Files (18), and People (12) views
+- **Filter Toggles**: Enable/disable different content types via dropdown
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Accessible Interface**: Full keyboard navigation and screen reader support
+
+### Search Results Examples
+- **People Results**: Show avatars, names, and online status indicators
+- **File Results**: Display appropriate icons for different file types (documents, images, videos, folders)
+- **Highlighted Queries**: Search terms are highlighted in orange for easy identification
+- **Context Information**: File locations, edit dates, and folder contents
+
 ## Usage
 
 1. **Install Dependencies**:
@@ -107,6 +129,13 @@ src/
    ```bash
    npm run build
    ```
+
+4. **Take Screenshots** (for documentation):
+   - Open the app in your browser
+   - Click the search button to open the modal
+   - Try different search terms like "a", "project", "design", "sarah"
+   - Use browser dev tools to capture at different screen sizes
+   - Save screenshots and update the placeholder URLs above
 
 ## Component API
 
